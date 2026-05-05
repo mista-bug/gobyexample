@@ -1,0 +1,48 @@
+/*
+Copyright © 2026 NAME HERE <EMAIL ADDRESS>
+*/
+package cmd
+
+import (
+	"fmt"
+	"time"
+
+	"github.com/spf13/cobra"
+)
+
+// timeFormattingParsingCmd represents the timeFormattingParsing command
+var timeFormattingParsingCmd = &cobra.Command{
+	Use:   "timeFormattingParsing",
+	Short: "https://gobyexample.com/time-formatting-parsing",
+	Run: func(cmd *cobra.Command, args []string) {
+		timeFormattingParsingInit()
+	},
+}
+
+func init() {
+	rootCmd.AddCommand(timeFormattingParsingCmd)
+}
+
+func timeFormattingParsingInit() {
+	p := fmt.Println
+
+	t := time.Now()
+	p(t.Format(time.RFC3339))
+
+	t1, _ := time.Parse(time.RFC3339, "2012-11-01T22:08:41+00:00")
+	p(t1)
+
+	p(t.Format("3:04PM"))
+	p(t.Format("Mon Jan _2 15:04:05 2006"))
+	p(t.Format("2006-01-02T15:04:05.999999-07:00"))
+	form := "3 04 PM"
+	t2, _ := time.Parse(form, "8 41 PM")
+	p(t2)
+
+	fmt.Printf("%d-%02d-%02dT%02d:%02d:%02d-00:00\n",
+		t.Year(), t.Month(), t.Day(),
+		t.Hour(), t.Minute(), t.Second())
+
+	_, err := time.Parse("Mon Jan _2 15:04:05 2006", "8:41PM")
+	p(err)
+}
