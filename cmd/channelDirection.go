@@ -12,7 +12,7 @@ import (
 // channelDirectionCmd represents the channelDirection command
 var channelDirectionCmd = &cobra.Command{
 	Use:   "channelDirection",
-	Short: "When using channels as function parameters, you can specify if a channel is meant to only send or receive values. This specificity increases the type-safety of the program.",
+	Short: "https://gobyexample.com/channel-directions",
 	Run: func(cmd *cobra.Command, args []string) {
 		channelDirectionInit()
 	},

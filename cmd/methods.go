@@ -12,7 +12,7 @@ import (
 // methodsCmd represents the methods command
 var methodsCmd = &cobra.Command{
 	Use:   "methods",
-	Short: "Go supports methods defined on struct types.",
+	Short: "https://gobyexample.com/methods",
 	Run: func(cmd *cobra.Command, args []string) {
 		methodsInit()
 	},

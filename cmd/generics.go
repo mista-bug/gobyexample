@@ -12,7 +12,7 @@ import (
 // genericsCmd represents the generics command
 var genericsCmd = &cobra.Command{
 	Use:   "generics",
-	Short: "A brief description of your command",
+	Short: "https://gobyexample.com/generics",
 	Run: func(cmd *cobra.Command, args []string) {
 		genericsInit()
 	},

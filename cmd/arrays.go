@@ -12,7 +12,7 @@ import (
 // arraysCmd represents the arrays command
 var arraysCmd = &cobra.Command{
 	Use:   "arrays",
-	Short: "In Go, an array is a numbered sequence of elements of a specific length. In typical Go code, slices are much more common; arrays are useful in some special scenarios.",
+	Short: "https://gobyexample.com/arrays",
 	Run: func(cmd *cobra.Command, args []string) {
 		arraysInit()
 	},

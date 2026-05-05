@@ -13,8 +13,7 @@ import (
 // errorsCmd represents the errors command
 var errorsCmd = &cobra.Command{
 	Use:   "errors",
-	Short: "A brief description of your command",
-	Long:  `In Go it’s idiomatic to communicate errors via an explicit, separate return value. This contrasts with the exceptions used in languages like Java, Python and Ruby and the overloaded single result / error value sometimes used in C. Go’s approach makes it easy to see which functions return errors and to handle them using the same language constructs employed for other, non-error tasks.`,
+	Short: "https://gobyexample.com/errors",
 	Run: func(cmd *cobra.Command, args []string) {
 		errorsInit()
 	},

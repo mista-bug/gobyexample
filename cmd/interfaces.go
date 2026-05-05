@@ -13,7 +13,7 @@ import (
 // interfacesCmd represents the interfaces command
 var interfacesCmd = &cobra.Command{
 	Use:   "interfaces",
-	Short: "Interfaces are named collections of method signatures.",
+	Short: "https://gobyexample.com/interfaces",
 
 	Run: func(cmd *cobra.Command, args []string) {
 		interfacesInit()

@@ -12,7 +12,7 @@ import (
 // rangeOverCmd represents the rangeOver command
 var rangeOverCmd = &cobra.Command{
 	Use:   "rangeOver",
-	Short: "range iterates over elements in a variety of built-in data structures. Let’s see how to use range with some of the data structures we’ve already learned.",
+	Short: "https://gobyexample.com/range-over-built-in-types",
 	Run: func(cmd *cobra.Command, args []string) {
 		rangeOverInit()
 	},

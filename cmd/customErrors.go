@@ -13,7 +13,7 @@ import (
 // customErrorsCmd represents the customErrors command
 var customErrorsCmd = &cobra.Command{
 	Use:   "customErrors",
-	Short: "It’s possible to define custom error types by implementing the Error() method on them. Here’s a variant on the example above that uses a custom type to explicitly represent an argument error.",
+	Short: "https://gobyexample.com/custom-errors",
 	Run: func(cmd *cobra.Command, args []string) {
 		customErrorsInit()
 	},

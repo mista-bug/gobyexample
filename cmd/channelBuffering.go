@@ -11,8 +11,8 @@ import (
 
 // channelBufferingCmd represents the channelBuffering command
 var channelBufferingCmd = &cobra.Command{
-	Use:  "channelBuffering",
-	Long: `By default channels are unbuffered, meaning that they will only accept sends (chan <-) if there is a corresponding receive (<- chan) ready to receive the sent value. Buffered channels accept a limited number of values without a corresponding receiver for those values.`,
+	Use:   "channelBuffering",
+	Short: "https://gobyexample.com/channel-buffering",
 	Run: func(cmd *cobra.Command, args []string) {
 		channelBufferingInit()
 	},

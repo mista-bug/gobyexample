@@ -12,7 +12,7 @@ import (
 // structCmd represents the struct command
 var structCmd = &cobra.Command{
 	Use:   "struct",
-	Short: "Go’s structs are typed collections of fields. They’re useful for grouping data together to form records.",
+	Short: "https://gobyexample.com/struct",
 	Run: func(cmd *cobra.Command, args []string) {
 		structInit()
 	},

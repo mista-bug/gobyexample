@@ -12,7 +12,7 @@ import (
 // functionsCmd represents the functions command
 var functionsCmd = &cobra.Command{
 	Use:   "functions",
-	Short: "Functions are central in Go. We’ll learn about functions with a few different examples.",
+	Short: "https://gobyexample.com/functions",
 	Run: func(cmd *cobra.Command, args []string) {
 		funcsInit()
 	},

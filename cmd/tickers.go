@@ -13,7 +13,7 @@ import (
 // tickersCmd represents the tickers command
 var tickersCmd = &cobra.Command{
 	Use:   "tickers",
-	Short: "Timers are for when you want to do something once in the future - tickers are for when you want to do something repeatedly at regular intervals. Here’s an example of a ticker that ticks periodically until we stop it.",
+	Short: "https://gobyexample.com/tickers",
 	Run: func(cmd *cobra.Command, args []string) {
 		tickersInit()
 	},

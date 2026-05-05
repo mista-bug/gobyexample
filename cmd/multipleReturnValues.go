@@ -12,7 +12,7 @@ import (
 // multipleReturnValuesCmd represents the multipleReturnValues command
 var multipleReturnValuesCmd = &cobra.Command{
 	Use:   "multipleReturnValues",
-	Short: "Go has built-in support for multiple return values. This feature is used often in idiomatic Go, for example to return both result and error values from a function.",
+	Short: "https://gobyexample.com/multiple-return-values",
 	Run: func(cmd *cobra.Command, args []string) {
 		multipleReturnValuesInit()
 	},

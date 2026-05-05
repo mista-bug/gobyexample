@@ -12,7 +12,7 @@ import (
 // variablesCmd represents the variables command
 var variablesCmd = &cobra.Command{
 	Use:   "variables",
-	Short: "In Go, variables are explicitly declared and used by the compiler to e.g. check type-correctness of function calls.",
+	Short: "https://gobyexample.com/variables",
 	Run: func(cmd *cobra.Command, args []string) {
 		variables()
 	},

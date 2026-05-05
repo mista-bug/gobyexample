@@ -13,7 +13,7 @@ import (
 // mapsCmd represents the maps command
 var mapsCmd = &cobra.Command{
 	Use:   "maps",
-	Short: "Maps are Go’s built-in associative data type (sometimes called hashes or dicts in other languages).",
+	Short: "https://gobyexample.com/maps",
 	Run: func(cmd *cobra.Command, args []string) {
 		mapsInit()
 	},

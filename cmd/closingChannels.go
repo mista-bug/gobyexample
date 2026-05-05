@@ -12,7 +12,7 @@ import (
 // closingChannelsCmd represents the closingChannels command
 var closingChannelsCmd = &cobra.Command{
 	Use:   "closingChannels",
-	Short: "Closing a channel indicates that no more values will be sent on it. This can be useful to communicate completion to the channel’s receivers.",
+	Short: "https://gobyexample.com/closing-channels",
 	Run: func(cmd *cobra.Command, args []string) {
 		closingChannelsInit()
 	},

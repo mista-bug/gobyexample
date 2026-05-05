@@ -12,7 +12,7 @@ import (
 // variadicFunctionsCmd represents the variadicFunctions command
 var variadicFunctionsCmd = &cobra.Command{
 	Use:   "variadicFunctions",
-	Short: "Variadic functions can be called with any number of trailing arguments. For example, fmt.Println is a common variadic function.",
+	Short: "https://gobyexample.com/variadic-functions",
 	Run: func(cmd *cobra.Command, args []string) {
 		variadicFunctionsInit()
 	},

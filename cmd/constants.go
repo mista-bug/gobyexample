@@ -15,7 +15,7 @@ const s string = "constant"
 
 var constantsCmd = &cobra.Command{
 	Use:   "constants",
-	Short: "Go supports constants of character, string, boolean, and numeric values.",
+	Short: "https://gobyexample.com/constants",
 	Run: func(cmd *cobra.Command, args []string) {
 		constants()
 	},

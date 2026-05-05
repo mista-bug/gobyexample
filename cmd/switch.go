@@ -13,7 +13,7 @@ import (
 // switchCmd represents the switch command
 var switchCmd = &cobra.Command{
 	Use:   "switch",
-	Short: "Switch statements express conditionals across many branches.",
+	Short: "https://gobyexample.com/switch",
 	Run: func(cmd *cobra.Command, args []string) {
 		switchInit()
 	},

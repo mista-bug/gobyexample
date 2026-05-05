@@ -12,9 +12,8 @@ import (
 
 // channelSynchronizationCmd represents the channelSynchronization command
 var channelSynchronizationCmd = &cobra.Command{
-	Use: "channelSynchronization",
-	// Short: "A brief description of your command",
-	Long: `We can use channels to synchronize execution across goroutines. Here’s an example of using a blocking receive to wait for a goroutine to finish. When waiting for multiple goroutines to finish, you may prefer to use a WaitGroup.`,
+	Use:   "channelSynchronization",
+	Short: "https://gobyexample.com/channel-synchronization",
 	Run: func(cmd *cobra.Command, args []string) {
 		channelSynchronizationInit()
 	},

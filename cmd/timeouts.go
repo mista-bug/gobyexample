@@ -12,9 +12,9 @@ import (
 
 // timeoutsCmd represents the timeouts command
 var timeoutsCmd = &cobra.Command{
-	Use: "timeouts",
-	// Short: "A brief description of your command",
-	Long: `Timeouts are important for programs that connect to external resources or that otherwise need to bound execution time. Implementing timeouts in Go is easy and elegant thanks to channels and select.`,
+	Use:   "timeouts",
+	Short: "https://gobyexample.com/timeouts",
+	// Long: `Timeouts are important for programs that connect to external resources or that otherwise need to bound execution time. Implementing timeouts in Go is easy and elegant thanks to channels and select.`,
 	Run: func(cmd *cobra.Command, args []string) {
 		timeoutsInit()
 	},

@@ -11,8 +11,8 @@ import (
 
 // nonBlockingChannelOperationsCmd represents the nonBlockingChannelOperations command
 var nonBlockingChannelOperationsCmd = &cobra.Command{
-	Use:  "nonBlockingChannelOperations",
-	Long: `Basic sends and receives on channels are blocking. However, we can use select with a default clause to implement non-blocking sends, receives, and even non-blocking multi-way selects.`,
+	Use:   "nonBlockingChannelOperations",
+	Short: "https://gobyexample.com/non-blocking-channel-operations",
 	Run: func(cmd *cobra.Command, args []string) {
 		// fmt.Println("nonBlockingChannelOperations called")
 		nonBlockingChannelOperationsInit()

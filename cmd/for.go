@@ -12,7 +12,7 @@ import (
 // forCmd represents the for command
 var forCmd = &cobra.Command{
 	Use:   "for",
-	Short: "for is Go’s only looping construct. Here are some basic types of for loops.",
+	Short: "https://gobyexample.com/for",
 	Run: func(cmd *cobra.Command, args []string) {
 		forInit()
 	},

@@ -11,9 +11,8 @@ import (
 
 // enumsCmd represents the enums command
 var enumsCmd = &cobra.Command{
-	Use: "enums",
-	// Short: "A brief description of your command",
-	Long: "Enumerated types (enums) are a special case of sum types. An enum is a type that has a fixed number of possible values, each with a distinct name. Go doesn’t have an enum type as a distinct language feature, but enums are simple to implement using existing language idioms.",
+	Use:   "enums",
+	Short: "https://gobyexample.com/enums",
 	Run: func(cmd *cobra.Command, args []string) {
 		enumsInit()
 	},

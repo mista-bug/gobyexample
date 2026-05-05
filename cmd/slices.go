@@ -13,7 +13,7 @@ import (
 // slicesCmd represents the slices command
 var slicesCmd = &cobra.Command{
 	Use:   "slices",
-	Short: "Slices are an important data type in Go, giving a more powerful interface to sequences than arrays.",
+	Short: "https://gobyexample.com/slices",
 	Run: func(cmd *cobra.Command, args []string) {
 		slicesInit()
 	},

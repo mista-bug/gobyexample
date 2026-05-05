@@ -12,7 +12,7 @@ import (
 // ifelseCmd represents the ifelse command
 var ifelseCmd = &cobra.Command{
 	Use:   "ifelse",
-	Short: "Branching with if and else in Go is straight-forward.",
+	Short: "https://gobyexample.com/if-else",
 	Run: func(cmd *cobra.Command, args []string) {
 		ifelse()
 	},

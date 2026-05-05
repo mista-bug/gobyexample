@@ -12,7 +12,7 @@ import (
 // valuesCmd represents the values command
 var valuesCmd = &cobra.Command{
 	Use:   "values",
-	Short: "Go has various value types including strings, integers, floats, booleans, etc. Here are a few basic examples.",
+	Short: "https://gobyexample.com/values",
 	Run: func(cmd *cobra.Command, args []string) {
 		values()
 	},

@@ -12,7 +12,7 @@ import (
 // closuresCmd represents the closures command
 var closuresCmd = &cobra.Command{
 	Use:   "closures",
-	Short: "Go supports anonymous functions, which can form closures. Anonymous functions are useful when you want to define a function inline without having to name it.",
+	Short: "https://gobyexample.com/closures",
 	Run: func(cmd *cobra.Command, args []string) {
 		closuresInit()
 	},

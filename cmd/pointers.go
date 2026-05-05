@@ -12,7 +12,7 @@ import (
 // pointersCmd represents the pointers command
 var pointersCmd = &cobra.Command{
 	Use:   "pointers",
-	Short: "Go supports pointers, allowing you to pass references to values and records within your program.",
+	Short: "https://gobyexample.com/pointers",
 	Run: func(cmd *cobra.Command, args []string) {
 		pointersInit()
 	},

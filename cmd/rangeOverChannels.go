@@ -12,7 +12,7 @@ import (
 // rangeOverChannelsCmd represents the rangeOverChannels command
 var rangeOverChannelsCmd = &cobra.Command{
 	Use:   "rangeOverChannels",
-	Short: "In a previous example we saw how for and range provide iteration over basic data structures. We can also use this syntax to iterate over values received from a channel.",
+	Short: "https://gobyexample.com/range-over-channels",
 	Run: func(cmd *cobra.Command, args []string) {
 		// fmt.Println("rangeOverChannels called")
 		rangeOverChannelsInit()

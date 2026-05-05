@@ -13,7 +13,7 @@ import (
 // selectCmd represents the select command
 var selectCmd = &cobra.Command{
 	Use:   "select",
-	Short: "Go’s select lets you wait on multiple channel operations. Combining goroutines and channels with select is a powerful feature of Go.",
+	Short: "https://gobyexample.com/select",
 	Run: func(cmd *cobra.Command, args []string) {
 		selectInit()
 	},

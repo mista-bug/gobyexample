@@ -13,7 +13,7 @@ import (
 // goroutinesCmd represents the goroutines command
 var goroutinesCmd = &cobra.Command{
 	Use:   "goroutines",
-	Short: "A goroutine is a lightweight thread of execution.",
+	Short: "https://gobyexample.com/goroutines",
 	Run: func(cmd *cobra.Command, args []string) {
 		goroutineInit()
 	},

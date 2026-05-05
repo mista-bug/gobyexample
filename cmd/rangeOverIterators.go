@@ -15,7 +15,7 @@ import (
 // rangeOverIteratorsCmd represents the rangeOverIterators command
 var rangeOverIteratorsCmd = &cobra.Command{
 	Use:   "rangeOverIterators",
-	Short: "Starting with version 1.23, Go has added support for iterators, which lets us range over pretty much anything!",
+	Short: "https://gobyexample.com/range-over-iterators",
 	Run: func(cmd *cobra.Command, args []string) {
 		roiInit()
 	},

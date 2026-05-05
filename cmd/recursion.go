@@ -12,7 +12,7 @@ import (
 // recursionCmd represents the recursion command
 var recursionCmd = &cobra.Command{
 	Use:   "recursion",
-	Short: "Go supports recursive functions. Here’s a classic example",
+	Short: "https://gobyexample.com/recursion",
 	Run: func(cmd *cobra.Command, args []string) {
 		recursionInit()
 	},
